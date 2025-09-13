@@ -1,0 +1,18 @@
+{
+  "listings": [
+    {
+      "id": 1,
+      "title": "Sunny 2BR Condo",
+      "price": 350000,
+      "location": "San Diego, CA",
+      "description": "Bright top-floor condo near parks and cafes. Updated kitchen and in-unit laundry. Parking included."
+    },
+    {
+      "id": 2,
+      "title": "Charming Bungalow",
+      "price": 489000,
+      "location": "Austin, TX",
+      "description": "Classic 3BR with porch and fenced yard. Walkable to shops. Fresh paint and new roof."
+    }
+  ]
+}
