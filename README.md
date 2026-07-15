@@ -28,6 +28,17 @@ cd C:\Users\sivar\deal_design
 python app.py
 ```
 
+## Screening answer files
+
+- `question1.py` — class hierarchy and polymorphism design
+- `question2.py` — composition vs inheritance for publishing state
+- `question3.py` — refactor for encapsulation and single responsibility
+- `question4.py` — observer pattern for UI, audit, and Snowflake updates
+
+## Git branch
+
+The work is committed on branch `screening-answers`.
+
 ## Notes
 
 - This solution uses Python 3 type hints and dataclasses for clarity.
